@@ -1,0 +1,14 @@
+{
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos),": "--install --add-users` من مجلد مواقع (dev وtest وsandboxes وdemos)،",
+  ".ddev.site, or with `--runtime docker` or": ".ddev.site، أو مع `--runtime docker` أو",
+  "\"` runs the Joomla CLI (cli/joomla.php) in it,": "\"` يشغّل واجهة سطر أوامر Joomla (cli/joomla.php) فيه،",
+  "` says what the site is; `--run \"": "` يبيّن ماهية الموقع؛ و`--run \"",
+  "` sets up webship-js with the Joomla step pack; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات Joomla؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`bash cmd-joomla-project.sh": "`bash cmd-joomla-project.sh",
+  "`bash cmd-tools-add-users.sh": "`bash cmd-tools-add-users.sh",
+  "`bash cmd-tools-joomla-cli.sh": "`bash cmd-tools-joomla-cli.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "in a container like every other project: on DDEV by default, at https://": "في حاوية مثل أي مشروع آخر: على DDEV افتراضيًا، على https://",
+  "joomla` adds the same accounts.": "joomla` يضيف الحسابات نفسها.",
+  "Joomla": "Joomla"
+}
