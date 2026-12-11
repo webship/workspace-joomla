@@ -1,0 +1,13 @@
+[
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos),",
+  ".ddev.site, or with `--runtime docker` or",
+  "\"` runs the Joomla CLI (cli/joomla.php) in it,",
+  "` says what the site is; `--run \"",
+  "` sets up webship-js with the Joomla step pack; `--run` runs the suite.",
+  "`bash cmd-joomla-project.sh",
+  "`bash cmd-tools-add-users.sh",
+  "`bash cmd-tools-joomla-cli.sh",
+  "`bash cmd-tools-testing.sh",
+  "in a container like every other project: on DDEV by default, at https://",
+  "joomla` adds the same accounts."
+]
