@@ -1,5 +1,9 @@
 # @webship.co/workspace-joomla
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-joomla) · [GitHub](https://github.com/webship/workspace-joomla) · [Issues](https://github.com/webship/workspace-joomla/issues) · [Releases](https://github.com/webship/workspace-joomla/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/joomla) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Joomla for the [Webship Workspace](https://github.com/webship/workspace) dashboard: a builder
 that makes a real Joomla site in a container, a Joomla CLI tool for the sites it built, the default
 accounts, the [Joomla step pack](https://github.com/webship/joomla-steps) wired into the
@@ -13,15 +17,17 @@ A site is also built on Docker Compose or on a Kubernetes cluster: see [Runtimes
 It is made from the reference platform plugin,
 [`@webship.co/workspace-wordpress`](https://github.com/webship/workspace-wordpress).
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
-bash core/scripts/plugins.sh --require github:webship/workspace-joomla   # npm install into the dashboard
+bash core/scripts/plugins.sh --require @webship.co/workspace-joomla   # npm install into the dashboard
 bash core/scripts/plugins.sh --activate joomla                            # plugins.joomla in settings.yml
 bash core/scripts/plugins.sh --install joomla                             # commands, functions, args, AI items
 bash core/scripts/plugins.sh --configure joomla                           # nothing to configure: it has no settings file
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require joomla --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page. `--install` is
 idempotent. `--uninstall` removes what it placed; an AI item you edited stays.
@@ -79,6 +85,19 @@ A workspace that knows none of this (Webship Workspace 1.0.8 and older) ignores 
 | `features/joomla-runtimes.feature` | The row, the test users and the pages of a Joomla site built on Docker Compose and on Kubernetes |
 
 The `workspacePlugin` block in `package.json` is the manifest the installer reads.
+
+## Users and roles
+
+The accounts the plugin makes on a site, the ones a scenario signs in as, each with a real role of Joomla (the build makes them with its own tools).
+
+| User | Role in Joomla | What they can do |
+| --- | --- | --- |
+| `administrator` | Super Users | Everything, incl. global configuration |
+| `manager` | Manager | Back end content, menus, users (no global config) |
+| `editor` | Editor | Front end: edits any article |
+| `member` | Registered | Front end login, own profile |
+
+Roles as Joomla documents them: https://docs.joomla.org/Help5.x:Users:_Groups
 
 ## The commands
 
